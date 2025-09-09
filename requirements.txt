@@ -1,0 +1,9 @@
+numpy
+pandas
+scikit-learn
+qiskit
+qiskit-machine-learning
+streamlit
+tensorflow
+matplotlib
+seaborn
